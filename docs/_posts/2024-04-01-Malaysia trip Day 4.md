@@ -31,6 +31,7 @@ This cab driver tried to skim us for some ringetts, by saying tolls are extra 30
 Grab saved us by not allowing the driver to add more than 15RM for the ride in the app. We just paid him whatever grab showed us to pay.
 
 ## Aartment check in & street art
+
 checked in to the hotel
 this is a 2.5BHK, hugeeeeeee
 with kitchen & all
