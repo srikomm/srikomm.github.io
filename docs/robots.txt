@@ -1,0 +1,19 @@
+# Allow search indexing, disallow AI training
+User-agent: *
+Content-Signal: search=yes, ai-train=no
+Allow: /
+
+# AI Training Crawlers & Control Tokens
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+User-agent: Meta-ExternalAgent
+User-agent: Amazonbot
+User-agent: MistralAI-Training
+User-agent: Bytespider
+Disallow: /
+
+# Keep if using jekyll-sitemap (replace with your actual URL)
+Sitemap: https://yourdomain.com/sitemap.xml
